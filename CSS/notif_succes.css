@@ -1,0 +1,27 @@
+body{
+    position: relative;
+}
+#notif_success{
+    position: fixed;
+    z-index: 1000;
+    background-color: white;
+    top: 80px;
+    left: 0;
+    transform: translateX(-150%);
+    animation: affiche_notif 3s linear;
+}
+
+@keyframes affiche_notif {
+    0%{
+        transform: translateX(-150%);
+    }
+    25%{
+        transform: translateX(0%);
+    }
+    75%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-150%);
+    }
+}
